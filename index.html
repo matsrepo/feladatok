@@ -3314,7 +3314,7 @@ const COURSES = [
   }
   ,{
     id: "infobiz",
-    code: "Szeminárium",
+    code: "",
     title: "Információbiztonsági tudatosság",
     desc: "Csaló vagy valódi? Adathalász levelek, social engineering, OSINT-nyomozás, zsarolóvírus a hivatalban – gyakorlati esetekkel és szimulációkkal.",
     units: [
@@ -3364,7 +3364,7 @@ function codeOf(a){
 function renderCourses(){
   $("#courses").innerHTML = COURSES.map(c => `
     <button class="pick" data-course="${c.id}" aria-pressed="${!!(course && course.id===c.id)}">
-      <span class="code">${esc(c.code)}</span>
+      ${c.code?`<span class="code">${esc(c.code)}</span>`:""}
       <h3>${esc(c.title)}</h3>
       <p>${esc(c.desc)}</p>
       <span class="meta"><span class="chip">${c.activities.length} feladat</span><span class="chip">${c.units.length} témakör</span></span>
