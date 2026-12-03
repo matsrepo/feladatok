@@ -427,6 +427,86 @@ select,input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-ra
 
 footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- záró ZH ---------- */
+.zh-gate{border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:22px;max-width:54ch}
+.zh-gate h3{margin:0 0 6px;font-family:var(--f-display);font-size:1.15rem}
+.zh-gate p{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.zh-gate-row{display:flex;gap:8px;flex-wrap:wrap}
+.zh-gate-row input{flex:1 1 200px;padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink);font:inherit}
+.zh-gate-err{color:var(--bad);font-weight:600;margin:10px 0 0 !important}
+.zh-gate-meta{margin:14px 0 0 !important;font-size:.82rem}
+
+.zh-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.zh-chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.8rem;color:var(--muted)}
+.zh-chip.clock b{font-family:var(--f-mono);color:var(--ink)}
+.zh-chip.clock b.over{color:var(--bad)}
+
+.zh-part{border-top:1px solid var(--line);padding-top:16px;margin-top:22px}
+.zh-part h3{margin:0 0 4px;font-family:var(--f-display);font-size:1.08rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+.zh-pn{font-family:var(--f-mono);font-size:.78rem;color:var(--stamp);text-transform:uppercase;letter-spacing:.04em}
+.zh-pt{font-family:var(--f-mono);font-size:.76rem;color:var(--muted);font-weight:400}
+.zh-pscore{margin-left:auto;font-family:var(--f-mono);font-size:.82rem;background:var(--stamp-soft);color:var(--stamp);border-radius:4px;padding:2px 8px}
+.zh-task{color:var(--muted);font-size:.9rem;margin:0 0 12px;max-width:78ch}
+
+.zh-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.zh-item,.zh-row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:10px;align-items:center;
+  border:1px solid var(--line);border-radius:4px;background:var(--surface);padding:8px 10px}
+.zh-n{font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.zh-t{font-size:.93rem}
+.zh-item.zh-ok,.zh-row.zh-ok{background:var(--ok-soft);border-color:var(--ok)}
+.zh-item.zh-no,.zh-row.zh-no{background:var(--bad-soft);border-color:var(--bad)}
+.zh-fb{grid-column:2/-1;font-size:.84rem;color:var(--muted);line-height:1.45}
+.zh-fb b{color:var(--ink)}
+.zh-two{display:flex;gap:4px}
+.zh-b{min-width:2.6rem;padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);
+  color:var(--ink);font-family:var(--f-mono);font-weight:600;font-size:.86rem;cursor:pointer}
+.zh-b.on{background:var(--stamp);border-color:var(--stamp);color:#fff}
+.zh-b:disabled{opacity:.75;cursor:default}
+.zh-sel select{padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink);font:inherit;font-size:.86rem;max-width:30ch}
+.zh-sel.wide select{max-width:46ch}
+.zh-given{font-size:.88rem;font-weight:600}
+.zh-legend{font-size:.8rem;color:var(--muted);margin:8px 0 0}
+
+.zh-opts{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
+.zh-opt{display:flex;gap:10px;width:100%;text-align:left;align-items:flex-start;
+  border:1px solid var(--line);border-radius:4px;background:var(--surface);padding:9px 11px;font:inherit;font-size:.92rem;color:var(--ink);cursor:pointer}
+.zh-opt.on{border-color:var(--stamp);background:var(--stamp-soft)}
+.zh-opt.zh-ok{border-color:var(--ok);background:var(--ok-soft)}
+.zh-opt.zh-no{border-color:var(--bad);background:var(--bad-soft)}
+.zh-l{font-family:var(--f-mono);font-weight:700;color:var(--muted)}
+.zh-sub{font-size:.92rem;margin:14px 0 8px}
+
+.zh-doc{border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:10px;display:flex;flex-direction:column;gap:6px}
+.zh-doc .seg.plain{background:none;border:0;color:var(--muted);font-style:italic;padding:4px 2px}
+.zh-audit select{max-width:22ch;font-size:.82rem}
+.zh-audit .zhfix{margin-top:6px;width:100%;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink);font:inherit;font-size:.82rem}
+
+.zh-result{border:1px solid var(--stamp);border-radius:6px;background:var(--stamp-soft);padding:18px;margin-bottom:8px}
+.zh-res-main{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.zh-res-pct{font-family:var(--f-display);font-size:2.4rem;font-weight:700;line-height:1}
+.zh-res-pt{font-family:var(--f-mono);color:var(--muted)}
+.zh-res-grade{font-family:var(--f-display);font-size:1.3rem;font-weight:700;margin:6px 0 14px}
+.zh-res-t{border-collapse:collapse;width:100%;max-width:46ch;font-size:.85rem;background:var(--surface);border-radius:4px;overflow:hidden}
+.zh-res-t th,.zh-res-t td{text-align:left;padding:5px 9px;border-bottom:1px solid var(--line)}
+.zh-res-t thead th{background:var(--stamp);color:#fff;font-size:.76rem}
+.zh-res-t tfoot td{font-weight:700;border-bottom:0}
+.zh-res-time{font-size:.88rem;margin:0 0 14px;color:var(--muted)}
+.zh-res-time b{font-family:var(--f-mono);color:var(--ink)}
+.zh-res-time .over{color:var(--bad);font-weight:600}
+.zh-res-time{font-size:.88rem;margin:0 0 12px}
+.zh-res-time b{font-family:var(--f-mono)}
+.zh-res-note{font-size:.8rem;color:var(--muted);margin:12px 0 0}
+.zh-actions{border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+
+@media (max-width:640px){
+  .zh-item,.zh-row{grid-template-columns:2.2rem 1fr;row-gap:8px}
+  .zh-two{grid-column:2/-1;justify-content:flex-start}
+  .zh-sel{grid-column:2/-1}
+  .zh-sel select{max-width:100%;width:100%}
+  .zh-pscore{margin-left:0}
+}
+
 </style>
 
 </head>
@@ -1679,7 +1759,8 @@ const A2 = [
       ]},
     ev:{ end:true, text:"Az ügy a beérkezéstől a selejtezésig végigment a teljes iratéletúton. Minden lépés nyomot hagyott a naplóban – ez teszi az iratot bizonyítékká." }
   }
-}
+},
+{"unit":"s","id":"s-zh","type":"zh","title":"Záró zárthelyi – online kitöltés","lead":"A papíralapú záró ZH online változata. Jelszóval indul, a végén a rendszer kiértékeli és érdemjegyet ad.","task":"Tizennégy feladat, összesen 107 pont. Töltsd ki mindet, majd a lap alján kattints a Kiértékelés gombra. Kitöltés közben nem kapsz visszajelzést – ez éles dolgozat.","note":"A 12. feladat kivonata és a 13. feladat szerződése a gyakorlóoldal 5.2 és 4.5 feladatának harmadik esete. A papíralapú dolgozattól eltérően itt a 13. és a 14. feladatnál nem kell indokolni: a pont a helyes jelölésért jár.","pass":"iratkezeles2026","mins":90,"total":107,"bands":[[91,"jeles (5)"],[81,"jó (4)"],[71,"közepes (3)"],[51,"elégséges (2)"],[0,"elégtelen (1)"]],"parts":[{"kind":"two","n":"1","title":"Irat vagy nem irat?","pts":1,"task":"Döntsd el, hogy az iratkezelés szempontjából iratnak minősül-e.","a":"I","b":"N","aLabel":"Irat","bLabel":"Nem irat","items":[{"t":"A hatósági ellenőrzésről felvett jegyzőkönyv.","ans":"I","why":"A szerv eljárása során keletkezett, a közfeladat ellátásához kapcsolódó, rögzített adattartalom – irat."},{"t":"A hivatal büféjének a falra kitett árlistája.","ans":"N","why":"Nem a szerv közfeladatának ellátása során keletkezett ügyviteli adathordozó; a szerv működésétől független tájékoztatás."},{"t":"Az ügyfél által cégkapun beküldött éves adatszolgáltatás.","ans":"I","why":"Elektronikus úton beérkezett beadvány: érkeztetni és iktatni kell. A hordozó nem befolyásolja az irat jellegét."},{"t":"Egy munkatárs hivatali jegyzetfüzetébe írt magánjellegű bevásárlólistája.","ans":"N","why":"Magánjellegű feljegyzés, nincs kapcsolata a szerv közfeladatával – a hordozó hivatali jellege nem teszi irattá."},{"t":"A szerv által megkötött vállalkozási szerződés aláírt példánya.","ans":"I","why":"A szerv jogviszonyt keletkeztető, hitelesített irata; egyben közérdekből nyilvános adatokat is tartalmaz."},{"t":"A hivatali kávéfőző gyártói használati utasítása.","ans":"N","why":"Kereskedelmi termékdokumentáció, nem a szerv ügyviteléhez kapcsolódó adathordozó."},{"t":"A levéltári átadás-átvételről felvett átadás-átvételi jegyzőkönyv.","ans":"I","why":"Az iratkezelési folyamat záró mozzanatát dokumentáló, nem selejtezhető irat."},{"t":"Egy szoftvercég kérés nélkül küldött, reklámcélú bemutatóanyaga.","ans":"N","why":"Reklámanyag: érdemi ügyintézést nem igényel, nem keletkeztet ügyet – nem irat."},{"t":"A telefonos panaszbejelentésről kitöltött és iktatott panaszfelvételi lap.","ans":"I","why":"A szóbeli bejelentés írásba foglalásával jön létre az irat; ettől lesz az ügy nyomon követhető."},{"t":"A szerv könyvtárában őrzött, megvásárolt jogi szakkönyv.","ans":"N","why":"Kiadvány, nem a szerv működése során keletkezett vagy hozzá beérkezett ügyviteli adathordozó."}]},{"kind":"text","n":"2","title":"Az ügy életútja","pts":1,"task":"Írd be az iratéletút nyolc szakaszának nevét a helyes sorrendben. Elég a szakasz neve, egy-két szó.","items":[{"t":"1. szakasz","ans":"Érkeztetés","accept":[],"why":"A beérkezett küldemény nyilvántartásba vétele a beérkezés napján, legkésőbb az azt követő munkanapon; ekkor rögzül a beérkezés időpontja, amelytől az ügyintézési határidő fut."},{"t":"2. szakasz","ans":"Iktatás","accept":[],"why":"Az irat nyilvántartásba vétele az iktatókönyvben: iktatószám, tárgy, előzményezés és irattári tételszám hozzárendelése."},{"t":"3. szakasz","ans":"Szignálás","accept":[],"why":"A vezető kijelöli az eljáró ügyintézőt (és szükség szerint a közreműködő szervezeti egységet), határidőt tűz, kezelési utasítást adhat."},{"t":"4. szakasz","ans":"Ügyintézés","accept":["érdemi ügyintézés"],"why":"Az érdemi munka: tényállás tisztázása, szükség szerint hiánypótlás, egyeztetés, végül a döntés tervezetének elkészítése."},{"t":"5. szakasz","ans":"Kiadmányozás","accept":[],"why":"A jogosult vezető aláírásával engedélyezi az irat külső kibocsátását – ettől lesz a tervezetből a szerv döntése."},{"t":"6. szakasz","ans":"Expediálás","accept":["kézbesítés","expediálás, kézbesítés"],"why":"A kiadmány továbbítása a címzett jogállásának megfelelő csatornán, a kézbesítés tényének és idejének dokumentálásával."},{"t":"7. szakasz","ans":"Irattárazás","accept":["irattárba helyezés","irattár","átmeneti irattár"],"why":"Az elintézett, lezárt ügyirat irattárba helyezése: teljességi ellenőrzés, majd elhelyezés az irattári terv szerinti rendben (átmeneti, utóbb központi irattár)."},{"t":"8. szakasz","ans":"Selejtezés vagy levéltárba adás","accept":["selejtezés","levéltárba adás","levéltári átadás","selejtezés / levéltárba adás"],"why":"Az őrzési idő leteltével a selejtezhető tétel bizottsági eljárásban, levéltári jóváhagyással megsemmisül; a maradandó értékű irat a közlevéltárba kerül."}]},{"kind":"sel","shuffleOptions":true,"n":"3","title":"Az elektronikus aláírás szintjei","pts":1,"task":"Melyik aláírási szintről van szó?","options":["egyszerű elektronikus aláírás","minősített elektronikus aláírás","fokozott biztonságú elektronikus aláírás"],"items":[{"t":"A dokumentum aljára beillesztett, beszkennelt aláíráskép.","ans":"egyszerű elektronikus aláírás","why":"A legalacsonyabb szint: az aláírót nem azonosítja egyedileg, a dokumentum utólagos változása nem mutatható ki."},{"t":"Minősített tanúsítványon alapul, és minősített aláírás-létrehozó eszközzel készül.","ans":"minősített elektronikus aláírás","why":"A saját kezű aláírással azonos joghatású (eIDAS)."},{"t":"Tanúsítványon alapul, az aláíró egyedileg azonosítható, és az aláírás utáni változás kimutatható – de nem minősített eszközön jött létre.","ans":"fokozott biztonságú elektronikus aláírás","why":"A közigazgatási kiadmányozás tipikus minimumszintje."}]},{"kind":"mc","n":"4","title":"Jogszabály és szabvány","pts":2,"task":"Mikor válik egy nemzetközi szabvány kötelezővé a magyar közigazgatási iratkezelésben? Karikázza be a helyes választ! Csak egy helyes válasz van.","options":["Soha: a szabvány szakmai ajánlás, jogi jelentősége semmilyen esetben nincs.","Mindig: a nemzetközi szabványok a hazai jogszabályok felett állnak, ütközés esetén a szabványt kell alkalmazni.","Akkor, ha jogszabály hivatkozik rá, illetve ha a szerv a saját szabályzatában vagy szerződésben vállalja az alkalmazását.","Akkor, ha a szervnél tanúsított iratkezelési szoftvert használnak – a tanúsítás minden szabványt kötelezővé tesz."],"ans":2,"why":"A jogszabály a kötelező minimumot adja, a szabvány a szakmai jó gyakorlatot; a szabvány akkor válik kötelezővé, ha jogszabály hivatkozik rá, vagy ha a szerv vállalja az alkalmazását.","extra":{"q":"Nevezz meg egy nemzetközi szabványt vagy követelménymodellt az iratkezelés területéről!","options":["MoReq","ISO 15489","ISO 30300","ISO 14721","GDPR","eIDAS","Ákr.","NIS2","ISO 9001","ISO 45001"],"good":["MoReq","ISO 15489","ISO 30300","ISO 14721"],"pts":1,"why":"Az iratkezelés szabványai: MoReq (követelménymodell), ISO 15489 (iratkezelés), ISO 30300 (iratkezelési irányítási rendszer), ISO 14721 (OAIS, hosszú távú megőrzés). A GDPR, az eIDAS, az Ákr. és a NIS2 jogszabály, nem szabvány; az ISO 9001 és az ISO 45001 más szakterületé."}},{"kind":"sel","shuffleOptions":true,"n":"5","title":"Melyik jogszabály miről szól?","pts":1,"task":"Párosítsd a jogszabályokat a szabályozási tárgyukkal. Hét leírás közül választhatsz, tehát kettő kimarad.","options":["a köziratok védelmének, a közlevéltári rendszernek és a levéltári átadásnak a kerettörvénye","az elektronikus ügyintézés és a digitális állam 2024-től hatályos kerettörvénye, az Eüsztv. utóda","a közfeladatot ellátó szervek iratkezelésének egységes követelményei az érkeztetéstől a selejtezésig","a személyes adatok kezelésének általános uniós szabályai: az adatkezelés elvei és az érintetti jogok","az elektronikus azonosítás és a bizalmi szolgáltatások – e-aláírás, e-bélyegző, időbélyegző – uniós kerete","a közérdekű adatok megismerésének és a közadatok újrahasznosításának hazai szabályai","az iratkezelési szoftverekkel szemben támasztott követelmények és a tanúsítás rendje"],"items":[{"t":"Ltv. (1995. évi LXVI. törvény)","ans":"a köziratok védelmének, a közlevéltári rendszernek és a levéltári átadásnak a kerettörvénye","why":""},{"t":"Dáptv. (2023. évi CIII. törvény)","ans":"az elektronikus ügyintézés és a digitális állam 2024-től hatályos kerettörvénye, az Eüsztv. utóda","why":""},{"t":"335/2005. (XII. 29.) Korm. rendelet","ans":"a közfeladatot ellátó szervek iratkezelésének egységes követelményei az érkeztetéstől a selejtezésig","why":""},{"t":"GDPR – (EU) 2016/679 rendelet","ans":"a személyes adatok kezelésének általános uniós szabályai: az adatkezelés elvei és az érintetti jogok","why":""},{"t":"eIDAS – (EU) 910/2014 rendelet","ans":"az elektronikus azonosítás és a bizalmi szolgáltatások – e-aláírás, e-bélyegző, időbélyegző – uniós kerete","why":""}]},{"kind":"sel","shuffleOptions":true,"n":"6","title":"Melyik szervezeti modell?","pts":1,"task":"Milyen modellben szervezték meg az iratkezelést?","options":["központosított","osztott","vegyes"],"items":[{"t":"Egy 12 fős járási hivatalban egyetlen ügykezelő végzi az érkeztetést, az iktatást és az irattárazást is.","ans":"központosított","why":"Kis szervezet, egy iktatóhely: minden iratkezelési mozzanat egy helyen, egy felelősnél fut össze."},{"t":"Egy országos hatáskörű szervnél mind a hét szakmai főosztály önálló iktatóhelyként maga érkeztet, iktat és irattároz.","ans":"osztott","why":"Több önálló iktatóhely, saját iktatókönyvvel – a szervezeti egységek önállóan kezelik a teljes folyamatot."},{"t":"Egy minisztériumban a központi iktató iktat, de a két háttérintézmény saját iktatóhelyként működik.","ans":"vegyes","why":"Központi és önálló iktatóhelyek egymás mellett: a modell a szervezeti tagoltsághoz igazodik."},{"t":"Egy 60 fős kormányhivatali főosztályon minden küldemény a titkárságra fut be, ott érkeztetik és iktatják, az ügyintézők csak a szignált ügyiratot kapják meg.","ans":"központosított","why":"A teljes nyilvántartásba vétel egy ponton történik; az ügyintéző a folyamatba már csak az érdemi szakaszban lép be."}]},{"kind":"sel","shuffleOptions":true,"n":"7","title":"Melyik követelmény sérül?","pts":1,"task":"Válaszd ki a leginkább illeszkedő iratkezelési követelményt.","options":["azonosíthatóság","nyomon követhetőség","ellenőrizhetőség","visszakereshetőség","bizalmasság","egyértelmű személyi felelősség","megváltoztathatatlanság (sértetlenség)","hozzáférhetőség","teljesség"],"items":[{"t":"A kiadmányon nem állapítható meg, ki hagyta jóvá a döntést.","ans":"egyértelmű személyi felelősség","why":"Kiadmányozó nélkül nem azonosítható, ki vállalta a döntés tartalmáért a felelősséget."},{"t":"Az iratkezelő rendszer naplózása ki van kapcsolva, így nem követhető, ki mit nyitott meg és módosított.","ans":"nyomon követhetőség","why":"A naplózás az iratok és a műveletek útjának utólagos rekonstruálását biztosítja."},{"t":"Az iktatókönyv tárgy rovata üres, a név- és tárgymutatót nem vezetik; a két éve zárult ügy iratát nem találják meg.","ans":"visszakereshetőség","why":"Érdemi tárgymegjelölés és segédletek nélkül az irat gyakorlatilag fellelhetetlen."},{"t":"A szerv a nyilvántartásból utólag, nyomtalanul törölt egy már iktatott tételt.","ans":"megváltoztathatatlanság (sértetlenség)","why":"Iktatott bejegyzés nem törölhető: csak érvénytelenítő záradékkal, a javítás dokumentálásával javítható."},{"t":"Egy pénzügyi adatokat tartalmazó aktát az ügyfélváróban, az asztalon hagytak.","ans":"bizalmasság","why":"Az iratot csak a jogosultak ismerhetik meg; a fizikai hozzáférés korlátozása is iratkezelési követelmény."}]},{"kind":"sel","shuffleOptions":true,"n":"8","title":"Ki a felelős érte?","pts":1,"task":"Kinek a feladatkörébe tartozik? Egy szereplő több tevékenységhez is tartozhat, és lesz olyan, amelyik egyikhez sem.","options":["a szerv vezetője","a szignáló","az ügyintéző","az ügykezelő","az illetékes közlevéltár","a kiadmányozó","a Kormányzati Iratkezelési Felügyelet"],"items":[{"t":"Kijelöli, hogy melyik ügyintéző járjon el az ügyben, és határidőt tűz.","ans":"a szignáló","why":"A szignálás vezetői jogkör: az iratkezelés felügyeletét ellátó vezető (vagy az általa felhatalmazott vezető) gyakorolja."},{"t":"Aláírásával dönt az irat külső kibocsátásáról, és vállalja a döntés tartalmáért a felelősséget.","ans":"a kiadmányozó","why":"Ez a kiadmányozás: ettől lesz a tervezetből a szerv döntése."},{"t":"Gondoskodik a kiadmány expediálásáról és a postázás dokumentálásáról.","ans":"az ügykezelő","why":"Ügykezelői (iratkezelői) feladat: a kimenő irat útjának rögzítése."},{"t":"Hozzájárul a selejtezéshez, és láttamozza a selejtezési jegyzőkönyvet.","ans":"az illetékes közlevéltár","why":"A közlevéltár ellenőrzi, nem kerül-e megsemmisítésre maradandó értékű irat; jóváhagyása nélkül a megsemmisítés tilos."},{"t":"A rábízott ügyben elkészíti a döntés tervezetét, és figyeli az ügyintézési határidőt.","ans":"az ügyintéző","why":"Érdemi ügyintézői feladat; a tervezet még nem kiadmány."}]},{"kind":"sel","shuffleOptions":true,"n":"9","title":"Az irattári terv felépítése","pts":1,"task":"Egészítsd ki a mondatokat a szókészletből. Hat hiányzó elem van, tíz közül választhatsz.","options":["ügykörei (feladatkörei)","szervezeti egységei","megőrzési időt","ügyintézési határidőt","évszámmal megadott őrzési idő","nem selejtezhető (NS) jelölés","irattári tételszám","iktatószám","mellékletként","önálló szabályzatként"],"items":[{"t":"Az irattári terv a tételeket a szerv … szerint csoportosítja","ans":"ügykörei (feladatkörei)","why":""},{"t":"…és minden tételhez … rendel","ans":"megőrzési időt","why":""},{"t":"A megőrzési idő egyik jelölése","ans":"évszámmal megadott őrzési idő","why":""},{"t":"A megőrzési idő másik jelölése","ans":"nem selejtezhető (NS) jelölés","why":""},{"t":"A tétel azonosítója, amelyet már az iktatáskor az ügyirathoz rendelünk","ans":"irattári tételszám","why":""},{"t":"Az irattári tervet az iratkezelési szabályzathoz … kell csatolni","ans":"mellékletként","why":""}]},{"kind":"two","n":"10","title":"Melyik részbe tartozik?","pts":1,"task":"Az irattári terv általános vagy különös részébe tartozik az ügy?","a":"Á","b":"K","aLabel":"Általános","bLabel":"Különös","items":[{"t":"A szerv éves költségvetési beszámolója.","ans":"Á","why":"Gazdálkodási ügy: minden szervnél előfordul, a működést támogatja."},{"t":"Építési engedélyezési eljárás iratai.","ans":"K","why":"A szerv szakmai (hatósági) feladatköréhez kötődő ügy."},{"t":"A munkatársak szabadságnyilvántartása.","ans":"Á","why":"Személyzeti ügy, a szerv működéséhez kapcsolódik."},{"t":"Anyakönyvi ügyek iratai.","ans":"K","why":"Ágazati szakfeladat, csak az arra hatáskörrel rendelkező szervnél fordul elő."},{"t":"Az iratkezelési szabályzat és módosításai.","ans":"Á","why":"Igazgatási-működési ügy, minden szervnél azonos jellegű."},{"t":"Birtokvédelmi eljárás iratai.","ans":"K","why":"A jegyző szakmai hatásköre, a szerv feladatköréhez kötött ügy."},{"t":"A szerv informatikai eszközbeszerzéseinek iratai.","ans":"Á","why":"Működést támogató beszerzési-gazdálkodási ügy."},{"t":"Közterület-használati engedélyek iratai.","ans":"K","why":"Önkormányzati hatósági szakfeladat."}]},{"kind":"two","n":"11","title":"Ki ellenőrzi, ki gyakorolja?","pts":1,"task":"Kormányzati Iratkezelési Felügyelet vagy illetékes közlevéltár?","a":"K","b":"L","aLabel":"KIF","bLabel":"Közlevéltár","items":[{"t":"Átveszi a maradandó értékű iratokat a tizenöt éves határidő lejártakor.","ans":"L","why":"Az illetékes közlevéltár a levéltári átadás címzettje (Ltv. 12. §)."},{"t":"Szabálytalanság észlelése esetén intézkedésre hívja fel a szerv vezetőjét, és határidőt szab.","ans":"K","why":"Felügyeleti jogkör az iratkezelési fegyelem érvényesítésére."},{"t":"A levéltárba adásra előkészített iratanyag rendezettségét és a segédletek meglétét vizsgálja.","ans":"L","why":"Az átadás-átvétel levéltári szakmai feltételeinek ellenőrzése."},{"t":"Az iratkezelési szabályzat jogszabályi megfelelőségét vizsgálja a szervnél.","ans":"K","why":"A szabályzat és végrehajtásának felügyelete."},{"t":"A szerv irattári tervét levéltári szempontból véleményezi: megállapítja, mely tételek maradandó értékűek.","ans":"L","why":"A maradandó érték megállapítása levéltári szakkérdés."}]},{"kind":"audit","n":"12","title":"Iktatókönyv-boncolás","task":"A PLD Példahivatal iktatókönyvi kivonatában hét hiba rejtőzik. Soronként válaszd ki, mi a hiba, a három iktatószám-hibánál pedig írd be a helyes iktatószámot is.","cols":["Iktatószám","Dátum","Ügyfél / partner","Tárgy","Ügyintéző","Tétel"],"cats":[{"id":"alszam","label":"Ismételt / kihagyott alszám","needsFix":true},{"id":"evkor","label":"Rossz évszám (évkör)","needsFix":true},{"id":"ugyirat","label":"Új főszám alszám helyett","needsFix":true},{"id":"tetel","label":"Eltérő tételszám egy ügyön belül"},{"id":"targy","label":"Nem érdemi tárgymegjelölés"},{"id":"kulonleges","label":"Adatvédelmi hiba a bejegyzésben"},{"id":"ugyintezo","label":"Hiányzó ügyintéző"}],"rows":[{"cells":["PLD/4201/2026","2026. 03. 02.","Nagy Ádám","Közterület-használati engedély iránti kérelem","Kiss R.","B530"]},{"cells":["PLD/4201-1/2026","2026. 03. 04.","Nagy Ádám","Hiánypótlási felhívás","Kiss R.","B530"]},{"cells":["PLD/4202/2026","2026. 03. 05.","Molnár Éva","Panaszbejelentés zajártalom miatt","Tóth B.","B418"]},{"cells":["PLD/4203/2026","2026. 03. 09.","Szabó Kft.","Ügyirat","Kiss R.","C520"],"bad":true,"cat":"targy","req":"Érdemi tárgymegjelölés: az ügy tárgyát azonosíthatóan, konkrétan kell rögzíteni.","why":"Az „Ügyirat” nem azonosítja az ügyet; a tárgymezőből ki kell derülnie, miről szól az irat."},{"cells":["PLD/4204/2025","2026. 03. 10.","Horváth Bt.","Árajánlat világítástechnikai felújításra","Kiss R.","C520"],"bad":true,"cat":"evkor","req":"Évkör-egyezés: az iktatószám évszáma az iktatás tárgyévével azonos.","fix":"PLD/4204/2026","why":"A beérkezés 2026. 03. 10., ezért az iktatószám évszáma 2026, nem 2025."},{"cells":["PLD/4205/2026","2026. 03. 12.","Kis Tamás","Méltányossági kérelem – mozgásszervi fogyatékosság miatt","Tóth B.","F605"],"bad":true,"cat":"kulonleges","req":"Adattakarékosság: különleges (egészségügyi) adat indokolatlanul nem kerülhet a nyilvántartásba.","why":"A fogyatékosság megnevezése különleges adat; a tárgyat egészségügyi adat nélkül kell megfogalmazni (pl. „Méltányossági kérelem”)."},{"cells":["PLD/4201-1/2026","2026. 03. 13.","Nagy Ádám","Hiánypótlás beérkezése","Kiss R.","B530"],"bad":true,"cat":"alszam","req":"Folyamatos alszámozás: az ügyirathoz tartozó minden iratot a következő, még ki nem osztott alszámmal kell iktatni.","fix":"PLD/4201-2/2026","why":"A PLD/4201-1/2026 alszámot a hiánypótlási felhívás már megkapta; a beérkezett hiánypótlás a PLD/4201-2/2026 alszámra kerül."},{"cells":["PLD/4201-3/2026","2026. 03. 16.","Nagy Ádám","Közterület-használati engedély – határozat","Kiss R.","B535"],"bad":true,"cat":"tetel","req":"Tételszám-egységesség: egy ügyirat valamennyi alszáma azonos irattári tételszám alá tartozik.","why":"A 4201-es ügy B530 tételszámon fut, ezért a határozat is B530 kellene legyen, nem B535."},{"cells":["PLD/4206/2026","2026. 03. 17.","Kelemen Zrt.","Számlakifogás","","C520"],"bad":true,"cat":"ugyintezo","req":"Teljes körű adatrögzítés / szignálás: minden iktatott tételhez ügyintézőt kell rendelni.","why":"Az Ügyintéző mező üres; felelős nélkül nem követhető nyomon az ügy és a határidő."},{"cells":["PLD/4207/2026","2026. 03. 19.","Nagy Ádám","Fellebbezés a PLD/4201-3/2026 határozat ellen","Kiss R.","B530"],"bad":true,"cat":"ugyirat","req":"Ügyirathoz tartozás: ugyanazon ügyben keletkezett irat a meglévő ügyirat következő alszáma, nem új főszám.","fix":"PLD/4201-4/2026","why":"A fellebbezés a 4201-es ügy határozata ellen irányul, tehát ugyanazon ügyirat része; a határozat (…-3) utáni PLD/4201-4/2026 alszámra kerül, nem új főszámra."}]},{"kind":"find","n":"13","title":"Kitakarás – mi adható ki közérdekű adatigénylésre?","pts":1,"task":"Döntsd el soronként, hogy a kiadott másolaton az adat kiadható-e.","a":"K","b":"T","aLabel":"Kiadható","bLabel":"Kitakarandó","docTitle":"Vállalkozási szerződés – PLD/1455/2025 (kivonat)","items":[{"head":"Iktatószám: PLD/1455-2/2025"},{"t":"Megrendelő: Példaváros Polgármesteri Hivatal (1234 Példaváros, Fő tér 1.)","ans":"K","why":"A közfeladatot ellátó szerv és székhelye nyilvános, kiadandó."},{"t":"Vállalkozó: Zöldág Kertépítő Kft.","ans":"K","why":"A szerződő gazdasági társaság neve nyilvános, kiadandó."},{"t":"Vállalkozó székhelye: Példaváros, Ipari út 8.","ans":"K","why":"A cég székhelye a cégnyilvántartásból nyilvános adat (nem magánlakcím), kiadandó."},{"t":"Cégjegyzékszám: 13-09-123456 • adószám: 12345678-2-13","ans":"K","why":"A cégjegyzékszám és a cég adószáma nyilvános (nem a magánszemély adóazonosító jele), kiadandó."},{"t":"A céget képviseli: Szabó Anna ügyvezető","ans":"K","why":"A szerződést aláíró képviselő neve e minőségében nyilvános, kiadandó."},{"t":"Az ügyvezető személyi igazolványának száma: 123456 AB • anyja neve: Tóth Mária","ans":"T","why":"A személyi igazolvány száma és az anyja neve személyes adat, a közfeladathoz nem szükséges, kitakarandó."},{"t":"Kapcsolattartó magán elérhetősége: +36 20 555 7788 • anna.szabo88@freemail.hu","ans":"T","why":"A munkatárs magán telefonszáma és e-mail-címe, kitakarandó."},{"t":"A szerződés tárgya: a központi park parkfenntartása 2025-ben","ans":"K","why":"A szerződés tárgya közérdekből nyilvános."},{"t":"Vállalkozói díj: nettó 3 200 000 Ft","ans":"K","why":"A közpénz-felhasználás értéke közérdekből nyilvános."},{"t":"Teljesítési határidő: 2025. 10. 31.","ans":"K","why":"A szerződés lényeges eleme, kiadandó."},{"t":"A szerződés időtartama: 2025. 04. 01. – 2025. 10. 31.","ans":"K","why":"A szerződés lényeges eleme, kiadandó."},{"t":"A teljesítést igazolja: dr. Kiss Péter osztályvezető (Városüzemeltetési Osztály)","ans":"K","why":"A hivatali minőségében eljáró ügyintéző neve és beosztása nyilvános, kiadandó."},{"t":"Az ügyvezető aláírásmintája és személyi igazolványának másolata a 3. sz. mellékletben","ans":"T","why":"Az aláírásminta és a személyi igazolvány másolata személyes adat, kitakarandó."},{"head":"Kelt: Példaváros, 2025. március 11."}]},{"kind":"two","n":"14","title":"Igaz vagy hamis?","pts":1,"task":"Döntsd el az állításokról, hogy igazak-e.","a":"I","b":"H","aLabel":"Igaz","bLabel":"Hamis","items":[{"t":"Az érkeztetést a küldemény beérkezésének napján, legkésőbb az azt követő munkanapon el kell végezni.","ans":"I","why":""},{"t":"Az ügyintézési határidő az iktatás napján kezdődik.","ans":"H","why":"A határidő a beérkezést követő napon indul, nem az iktatástól."},{"t":"Az iktatókönyv sorszámait évenként egytől kezdődően, zárt rendszerben, folyamatosan kell kiosztani.","ans":"I","why":""},{"t":"A tévesen kiosztott iktatószám a javítás után újra kiadható egy másik iratnak.","ans":"H","why":"A tévesen kiosztott iktatószám nem használható fel újra: a zárt sorszámozás és a hitelesség sérülne."},{"t":"Az ügyirathoz tartozó későbbi iratok a főszám alszámaira kerülnek, nem új főszámra.","ans":"I","why":""},{"t":"A szignálás a döntés tartalmáért való felelősség vállalása.","ans":"H","why":"Az a kiadmányozás; a szignálás az eljáró ügyintéző kijelölése és a határidő tűzése."},{"t":"A láttamozás önmagában nem keletkeztet joghatást.","ans":"I","why":""},{"t":"Az „s. k.” kiadmányozás esetén a kiadmány hitelesítési záradék nélkül is hiteles.","ans":"H","why":"Saját kezű aláírás hiányában a szabályzat szerinti hitelesítési záradék teszi hitelessé; záradék nélkül formailag hibás."},{"t":"Selejtezni csak az irattári tervben selejtezhetőként megjelölt tételeket lehet, a megőrzési idő letelte után.","ans":"I","why":""},{"t":"A selejtezési jegyzőkönyvet a megsemmisítés után kell megküldeni az illetékes közlevéltárnak.","ans":"H","why":"A megsemmisítés előtt kell megküldeni: a közlevéltár hozzájárulása a megsemmisítés előfeltétele."},{"t":"Maga a selejtezési jegyzőkönyv nem selejtezhető.","ans":"I","why":""},{"t":"A nem selejtezhető köziratokat főszabály szerint a keletkezés naptári évétől számított tizenötödik év végéig kell az illetékes közlevéltárnak átadni.","ans":"I","why":""},{"t":"Hosszú távú megőrzésre a gyártófüggő, titkosított vagy makrót tartalmazó formátumok is alkalmasak, ha a szerv rendelkezik a megnyitásukhoz szükséges szoftverrel.","ans":"H","why":"Archiválásra nyílt, dokumentált, széles körben támogatott formátum kell (pl. PDF/A); a szoftverfüggőség maga a kockázat."},{"t":"A közérdekű adatigénylés teljesítésekor magán az eredeti iraton kell elvégezni a kitakarást.","ans":"H","why":"Az eredeti irat változatlan marad; a kiadásra szánt példány külön, dokumentáltan készül."},{"t":"Az iktatószám önmagában tartalom szerinti visszakeresésre is alkalmas.","ans":"H","why":"Az iktatószám a nyilvántartásba vétel rendjét azonosítja; tartalom szerinti kereséshez név- és tárgymutató kell."}]}]}
 ];
 
 /* ===== Teljes ügymenet a gyakorló ügyiratkezelőben ===== */
@@ -3339,7 +3420,7 @@ const store = {
   get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
   set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
-const TYPE = { mcq:"Feleletválasztós", order:"Sorrend", match:"Párosítás", sim:"Szimuláció", find:"Hibakereső", form:"Kitöltős", cards:"Tanulókártya", flow:"Teljes ügymenet", osint:"OSINT-nyomozás", audit:"Iktatókönyv-boncolás" };
+const TYPE = { mcq:"Feleletválasztós", order:"Sorrend", match:"Párosítás", sim:"Szimuláció", find:"Hibakereső", form:"Kitöltős", cards:"Tanulókártya", flow:"Teljes ügymenet", osint:"OSINT-nyomozás", audit:"Iktatókönyv-boncolás", zh:"Záró ZH" };
 let course = null, unitFilter = "all";
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
@@ -3443,7 +3524,7 @@ function openActivity(id){
     ${a.note?`<p class="note">${esc(a.note)}</p>`:""}`;
   $("#back").onclick = () => { s.hidden = true; renderActivities(); $("#step2").scrollIntoView({behavior:"smooth"}); };
   $("#reset").onclick = () => openActivity(id);
-  ({mcq:runMcq, order:runOrder, match:runMatch, sim:runSim, find:runFind, form:runForm, cards:runCards, flow:runFlow, osint:runOsint, audit:runAudit})[a.type](a);
+  ({mcq:runMcq, order:runOrder, match:runMatch, sim:runSim, find:runFind, form:runForm, cards:runCards, flow:runFlow, osint:runOsint, audit:runAudit, zh:runZh})[a.type](a);
   s.scrollIntoView({behavior:"smooth", block:"start"});
 }
 
@@ -4008,6 +4089,261 @@ function openRandom(unitId){
   const pick = pool[Math.floor(Math.random()*pool.length)];
   lastRandom = pick.id;
   openActivity(pick.id);
+}
+
+/* ---------- záró ZH (jelszavas, kiértékeléssel) ---------- */
+function zhClock(s){ const m=Math.floor(s/60), x=s%60; return `${String(m).padStart(2,"0")}:${String(x).padStart(2,"0")}`; }
+function zhTextOk(v, it){
+  if(!v || !String(v).trim()) return false;
+  const g = normA(v);
+  return [it.ans].concat(it.accept||[]).some(x => normA(x) === g);
+}
+function zhTime(s){
+  const m = Math.floor(s/60), r = s%60;
+  return m ? `${m} perc ${String(r).padStart(2,"0")} másodperc` : `${r} másodperc`;
+}
+function zhGrade(a, pct){ const b = a.bands.find(x => pct >= x[0]); return b ? b[1] : a.bands[a.bands.length-1][1]; }
+function zhPts(p){
+  if(p.kind==="two" || p.kind==="sel" || p.kind==="text") return p.items.length * p.pts;
+  if(p.kind==="find") return p.items.filter(i=>!i.head).length * p.pts;
+  if(p.kind==="mc") return p.pts + p.extra.pts;
+  if(p.kind==="audit"){ const bad=p.rows.filter(r=>r.bad); return bad.length*2 + bad.filter(r=>r.fix).length; }
+  return 0;
+}
+function runZh(a){
+  const total = a.total || a.parts.reduce((s,p)=>s+zhPts(p),0);
+  const ans = a.parts.map(p => {
+    if(p.kind==="two"||p.kind==="sel"||p.kind==="text") return p.items.map(()=>"");
+    if(p.kind==="find") return p.items.map(()=>"");
+    if(p.kind==="mc") return { pick:-1, std:"" };
+    if(p.kind==="audit") return { sel:p.rows.map(()=>""), fix:p.rows.map(()=>"") };
+    return null;
+  });
+  const opts = a.parts.map(p => (p.kind==="sel" && p.shuffleOptions) ? shuffle(p.options) : p.options);
+  let open = false, checked = false, t0 = 0, timer = null, elapsed = 0;
+  setScore(0, total);
+
+  const gate = () => {
+    $("#body").innerHTML = `
+      <div class="zh-gate">
+        <h3>Jelszóval védett dolgozat</h3>
+        <p>Ezt a feladatsort az oktató nyitja meg. Írd be a kapott jelszót, utána indul a dolgozat.</p>
+        <div class="zh-gate-row">
+          <input id="zhpass" type="password" placeholder="Jelszó" autocomplete="off" spellcheck="false">
+          <button class="btn" id="zhgo">Indítás</button>
+        </div>
+        <p class="zh-gate-err" id="zherr" hidden>Hibás jelszó.</p>
+        <p class="zh-gate-meta">${a.parts.length} feladat · ${total} pont${a.mins?` · ajánlott idő: ${a.mins} perc`:""}</p>
+      </div>`;
+    const go = () => {
+      if($("#zhpass").value.trim() === a.pass){ open = true; t0 = Date.now(); draw(); tick(); }
+      else { $("#zherr").hidden = false; $("#zhpass").select(); }
+    };
+    $("#zhgo").onclick = go;
+    $("#zhpass").onkeydown = e => { if(e.key==="Enter") go(); };
+    $("#zhpass").focus();
+  };
+
+  const tick = () => {
+    if(timer) clearInterval(timer);
+    timer = setInterval(() => {
+      const el = document.getElementById("zhclock");
+      if(!el || checked){ clearInterval(timer); return; }
+      const s = Math.floor((Date.now()-t0)/1000);
+      el.textContent = zhClock(s);
+      if(a.mins && s > a.mins*60) el.classList.add("over");
+    }, 1000);
+  };
+
+  /* ---- egy-egy feladat kirajzolása ---- */
+  const two = (p,pi) => `<ol class="zh-list">${p.items.map((it,i)=>{
+    const v = ans[pi][i], cls = checked ? (v===it.ans?"zh-ok":"zh-no") : "";
+    return `<li class="zh-item ${cls}">
+      <span class="zh-n">${String(i+1).padStart(2,"0")}</span>
+      <span class="zh-t">${esc(it.t)}</span>
+      <span class="zh-two">
+        <button type="button" class="zh-b ${v===p.a?"on":""}" data-p="${pi}" data-i="${i}" data-v="${p.a}" ${checked?"disabled":""}>${esc(p.a)}</button>
+        <button type="button" class="zh-b ${v===p.b?"on":""}" data-p="${pi}" data-i="${i}" data-v="${p.b}" ${checked?"disabled":""}>${esc(p.b)}</button>
+      </span>
+      ${checked?`<span class="zh-fb">${v===it.ans?"✓":"✗"} <b>${esc(it.ans)}</b>${it.why?" – "+esc(it.why):""}</span>`:""}
+    </li>`;}).join("")}</ol>
+    <p class="zh-legend">${esc(p.a)} = ${esc(p.aLabel)} · ${esc(p.b)} = ${esc(p.bLabel)}</p>`;
+
+  const sel = (p,pi) => `<ol class="zh-list">${p.items.map((it,i)=>{
+    const v = ans[pi][i], cls = checked ? (v===it.ans?"zh-ok":"zh-no") : "";
+    return `<li class="zh-item ${cls}">
+      <span class="zh-n">${String(i+1).padStart(2,"0")}</span>
+      <span class="zh-t">${esc(it.t)}</span>
+      <span class="zh-sel">${checked
+        ? `<span class="zh-given">${v?esc(v):"<em>nincs válasz</em>"}</span>`
+        : `<select data-p="${pi}" data-i="${i}"><option value="">— válassz… —</option>${opts[pi].map(o=>`<option value="${esc(o)}"${v===o?" selected":""}>${esc(o)}</option>`).join("")}</select>`}</span>
+      ${checked?`<span class="zh-fb">${v===it.ans?"✓":"✗"} <b>${esc(it.ans)}</b>${it.why?" – "+esc(it.why):""}</span>`:""}
+    </li>`;}).join("")}</ol>`;
+
+  const txt = (p,pi) => `<ol class="zh-list">${p.items.map((it,i)=>{
+    const v = ans[pi][i], good = zhTextOk(v,it), cls = checked ? (good?"zh-ok":"zh-no") : "";
+    return `<li class="zh-item ${cls}">
+      <span class="zh-n">${String(i+1).padStart(2,"0")}</span>
+      <span class="zh-t">${esc(it.t)}</span>
+      <span class="zh-sel">${checked
+        ? `<span class="zh-given">${v?esc(v):"<em>nincs válasz</em>"}</span>`
+        : `<input class="zhtext" data-p="${pi}" data-i="${i}" value="${esc(v)}" autocomplete="off" spellcheck="false" placeholder="A szakasz neve…">`}</span>
+      ${checked?`<span class="zh-fb">${good?"✓":"✗"} <b>${esc(it.ans)}</b>${it.why?" – "+esc(it.why):""}</span>`:""}
+    </li>`;}).join("")}</ol>`;
+
+  const mc = (p,pi) => {
+    const st = ans[pi];
+    return `<div class="zh-mc">
+      <ol class="zh-opts">${p.options.map((o,i)=>{
+        const on = st.pick===i, cls = checked ? (i===p.ans?"zh-ok":(on?"zh-no":"")) : "";
+        return `<li><button type="button" class="zh-opt ${on?"on":""} ${cls}" data-p="${pi}" data-mc="${i}" ${checked?"disabled":""}><span class="zh-l">${String.fromCharCode(65+i)}</span>${esc(o)}</button></li>`;
+      }).join("")}</ol>
+      ${checked?`<p class="zh-fb">${st.pick===p.ans?"✓":"✗"} Helyes: <b>${String.fromCharCode(65+p.ans)}</b> – ${esc(p.why)}</p>`:""}
+      <p class="zh-sub">${esc(p.extra.q)} <span class="zh-pt">(${p.extra.pts} pont)</span></p>
+      <div class="zh-sel wide">${checked
+        ? `<span class="zh-given">${st.std?esc(st.std):"<em>nincs válasz</em>"}</span>`
+        : `<select data-p="${pi}" data-std="1"><option value="">— válassz… —</option>${p.extra.options.map(o=>`<option value="${esc(o)}"${st.std===o?" selected":""}>${esc(o)}</option>`).join("")}</select>`}</div>
+      ${checked?`<p class="zh-fb">${p.extra.good.includes(st.std)?"✓":"✗"} ${esc(p.extra.why)}</p>`:""}
+    </div>`;
+  };
+
+  const find = (p,pi) => {
+    let n = 0;
+    return `<div class="zh-doc"><div class="doc-title">${esc(p.docTitle)}</div>
+      ${p.items.map((it,i)=>{
+        if(it.head) return `<div class="seg plain">${esc(it.head)}</div>`;
+        n++; const v = ans[pi][i], cls = checked ? (v===it.ans?"zh-ok":"zh-no") : "";
+        return `<div class="zh-row ${cls}">
+          <span class="zh-n">${String(n).padStart(2,"0")}</span>
+          <span class="zh-t">${esc(it.t)}</span>
+          <span class="zh-two">
+            <button type="button" class="zh-b ${v===p.a?"on":""}" data-p="${pi}" data-i="${i}" data-v="${p.a}" ${checked?"disabled":""}>${esc(p.a)}</button>
+            <button type="button" class="zh-b ${v===p.b?"on":""}" data-p="${pi}" data-i="${i}" data-v="${p.b}" ${checked?"disabled":""}>${esc(p.b)}</button>
+          </span>
+          ${checked?`<span class="zh-fb">${v===it.ans?"✓":"✗"} <b>${esc(it.ans)}</b> – ${esc(it.why)}</span>`:""}
+        </div>`;}).join("")}</div>
+      <p class="zh-legend">${esc(p.a)} = ${esc(p.aLabel)} · ${esc(p.b)} = ${esc(p.bLabel)}</p>`;
+  };
+
+  const audit = (p,pi) => {
+    const st = ans[pi], byId = Object.fromEntries(p.cats.map(c=>[c.id,c]));
+    return `<div class="audit-scroll"><table class="audit-t zh-audit">
+      <thead><tr>${p.cols.map(c=>`<th>${esc(c)}</th>`).join("")}<th class="hcol">Mi a hiba?</th></tr></thead>
+      <tbody>${p.rows.map((r,i)=>{
+        const v = st.sel[i], c = byId[v];
+        let cls = "";
+        if(checked){ if(r.bad) cls = v===r.cat ? "r-right" : (v&&v!=="ok") ? "r-partial" : "r-missed";
+                     else cls = (v&&v!=="ok") ? "r-false" : ""; }
+        const cell = checked
+          ? `<span class="zh-given">${v==="ok"?"szabályos":v?esc((byId[v]||{}).label||""):"<em>nincs válasz</em>"}</span>
+             ${r.bad?`<span class="zh-fb">helyesen: <b>${esc((byId[r.cat]||{}).label||"")}</b>${r.fix?` · iktatószám: <b>${esc(r.fix)}</b>`:""}</span>`:""}`
+          : `<select class="zhsel" data-p="${pi}" data-i="${i}"><option value="">— válassz… —</option><option value="ok"${v==="ok"?" selected":""}>Szabályos sor (nincs hiba)</option>${p.cats.map(ct=>`<option value="${ct.id}"${v===ct.id?" selected":""}>${esc(ct.label)}</option>`).join("")}</select>${(c&&c.needsFix)?`<input class="afix zhfix" data-p="${pi}" data-i="${i}" placeholder="Helyes iktatószám…" value="${esc(st.fix[i])}" autocomplete="off" spellcheck="false">`:""}`;
+        return `<tr class="${cls}">${r.cells.map(x=>`<td>${x?esc(x):'<span class="aempty">—</span>'}</td>`).join("")}<td class="hcol">${cell}</td></tr>`;
+      }).join("")}</tbody></table></div>
+      <p class="zh-legend">Hibánként 1 pont a megtalálásért és 1 a követelmény megnevezéséért; a három iktatószám-javításért 1-1 pont.</p>`;
+  };
+
+  /* ---- pontozás ---- */
+  const scoreOf = pi => {
+    const p = a.parts[pi], st = ans[pi];
+    if(p.kind==="two"||p.kind==="sel") return p.items.filter((it,i)=>st[i]===it.ans).length * p.pts;
+    if(p.kind==="text") return p.items.filter((it,i)=>zhTextOk(st[i],it)).length * p.pts;
+    if(p.kind==="find") return p.items.filter((it,i)=>!it.head && st[i]===it.ans).length * p.pts;
+    if(p.kind==="mc") return (st.pick===p.ans ? p.pts : 0) + (p.extra.good.includes(st.std) ? p.extra.pts : 0);
+    if(p.kind==="audit"){
+      let n = 0;
+      p.rows.forEach((r,i)=>{ if(!r.bad) return;
+        const v = st.sel[i];
+        if(v && v!=="ok") n++;
+        if(v===r.cat) n++;
+        if(r.fix && normA(st.fix[i])===normA(r.fix)) n++; });
+      return n;
+    }
+    return 0;
+  };
+
+  const draw = () => {
+    const earned = checked ? a.parts.reduce((s,p,i)=>s+scoreOf(i),0) : 0;
+    const pct = checked ? Math.round(earned/total*100) : 0;
+    $("#body").innerHTML = `
+      <div class="zh">
+        <div class="zh-bar">
+          <span class="zh-chip">${a.parts.length} feladat</span>
+          <span class="zh-chip">${total} pont</span>
+          ${a.mins?`<span class="zh-chip">ajánlott: ${a.mins} perc</span>`:""}
+          ${checked?"":`<span class="zh-chip clock">Eltelt: <b id="zhclock">00:00</b></span>`}
+        </div>
+        ${checked?`<div class="zh-result">
+          <div class="zh-res-main"><span class="zh-res-pct">${pct}%</span><span class="zh-res-pt">${earned} / ${total} pont</span></div>
+          <div class="zh-res-grade">${esc(zhGrade(a,pct))}</div>
+          <p class="zh-res-time">Kitöltésre fordított idő: <b>${zhTime(elapsed)}</b>${a.mins?(elapsed>a.mins*60?` <span class="over">– túllépés: ${zhTime(Math.round(elapsed-a.mins*60))} a ${a.mins} perces kerethez képest</span>`:` · a ${a.mins} perces kereten belül`):""}</p>
+          <table class="zh-res-t"><thead><tr><th>#</th><th>Feladat</th><th>Pont</th></tr></thead><tbody>
+            ${a.parts.map((p,i)=>`<tr><td class="mono">${esc(p.n)}.</td><td>${esc(p.title)}</td><td class="mono">${scoreOf(i)} / ${zhPts(p)}</td></tr>`).join("")}
+          </tbody><tfoot><tr><td></td><td>Összesen</td><td class="mono">${earned} / ${total}</td></tr></tfoot></table>
+          <p class="zh-res-note">Ponthatárok: ${a.bands.map(b=>`${b[1]} ${b[0]}%${b[0]?"-tól":""}`).join(" · ")}. A részletes javítás feladatonként lent olvasható.</p>
+        </div>`:""}
+        ${a.parts.map((p,pi)=>`
+          <section class="zh-part">
+            <h3><span class="zh-pn">${esc(p.n)}. feladat</span> ${esc(p.title)} <span class="zh-pt">${zhPts(p)} pont</span>${checked?`<span class="zh-pscore">${scoreOf(pi)} / ${zhPts(p)}</span>`:""}</h3>
+            <p class="zh-task">${esc(p.task)}</p>
+            ${p.kind==="two"?two(p,pi):p.kind==="sel"?sel(p,pi):p.kind==="text"?txt(p,pi):p.kind==="mc"?mc(p,pi):p.kind==="find"?find(p,pi):audit(p,pi)}
+            ${p.note?`<p class="note">${esc(p.note)}</p>`:""}
+          </section>`).join("")}
+        <div class="actions zh-actions">
+          ${checked?`<button class="btn ghost" id="zhagain">Új kitöltés</button>`
+                   :`<button class="btn" id="zhcheck">Kiértékelés</button><span class="empty" style="align-self:center" id="zhleft"></span>`}
+        </div>
+      </div>`;
+
+    const left = () => {
+      const el = document.getElementById("zhleft"); if(!el) return;
+      let miss = 0;
+      a.parts.forEach((p,pi)=>{ const st = ans[pi];
+        if(p.kind==="two"||p.kind==="sel"||p.kind==="text") miss += st.filter(x=>!x.trim()).length;
+        else if(p.kind==="find") miss += p.items.filter((it,i)=>!it.head && !st[i]).length;
+        else if(p.kind==="mc") miss += (st.pick<0?1:0) + (st.std?0:1);
+        else if(p.kind==="audit") miss += st.sel.filter(x=>!x).length; });
+      el.textContent = miss ? `${miss} kitöltetlen rovat` : "minden rovat kitöltve";
+    };
+
+    if(!checked){
+      $("#body").querySelectorAll(".zh-b").forEach(b => b.onclick = () => {
+        ans[+b.dataset.p][+b.dataset.i] = b.dataset.v;
+        b.parentElement.querySelectorAll(".zh-b").forEach(x=>x.classList.toggle("on", x===b));
+        left();
+      });
+      $("#body").querySelectorAll("select[data-i]:not(.zhsel)").forEach(s => s.onchange = () => { ans[+s.dataset.p][+s.dataset.i] = s.value; left(); });
+      $("#body").querySelectorAll(".zhtext").forEach(inp => inp.oninput = () => { ans[+inp.dataset.p][+inp.dataset.i] = inp.value; left(); });
+      $("#body").querySelectorAll("select[data-std]").forEach(s => s.onchange = () => { ans[+s.dataset.p].std = s.value; left(); });
+      $("#body").querySelectorAll(".zh-opt").forEach(b => b.onclick = () => {
+        ans[+b.dataset.p].pick = +b.dataset.mc;
+        b.closest(".zh-opts").querySelectorAll(".zh-opt").forEach(x=>x.classList.toggle("on", x===b));
+        left();
+      });
+      $("#body").querySelectorAll(".zhsel").forEach(s => s.onchange = () => { ans[+s.dataset.p].sel[+s.dataset.i] = s.value; draw(); });
+      $("#body").querySelectorAll(".zhfix").forEach(inp => inp.oninput = () => { ans[+inp.dataset.p].fix[+inp.dataset.i] = inp.value; });
+      left();
+      $("#zhcheck").onclick = () => {
+        if(!confirm("Biztosan leadod a dolgozatot? A kiértékelés után már nem módosíthatsz.")) return;
+        checked = true; elapsed = Math.floor((Date.now()-t0)/1000); if(timer) clearInterval(timer);
+        const e2 = a.parts.reduce((s,p,i)=>s+scoreOf(i),0);
+        finish(a, e2, total); draw();
+        $("#body").scrollIntoView({behavior:"smooth", block:"start"});
+      };
+    } else {
+      $("#zhagain").onclick = () => {
+        checked = false; open = false; elapsed = 0; elapsed = 0;
+        a.parts.forEach((p,pi)=>{
+          if(p.kind==="two"||p.kind==="sel"||p.kind==="text"||p.kind==="find") ans[pi] = ans[pi].map(()=>"");
+          else if(p.kind==="mc") ans[pi] = { pick:-1, std:"" };
+          else if(p.kind==="audit") ans[pi] = { sel:p.rows.map(()=>""), fix:p.rows.map(()=>"") };
+        });
+        setScore(0,total); gate();
+      };
+    }
+  };
+
+  gate();
 }
 
 /* ---------- indulás ---------- */
