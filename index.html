@@ -3598,13 +3598,13 @@ const DF_NYOMOZAS = {
 };
 
 /* ---------- MI vagy valódi? – képfelismerés (6. témakör, gyakorlati) ----------
-   A képeket a build ágyazza be: img/aik_1.* … img/aik_8.* (amíg nincs kép, helykitöltő SVG).
+   A képeket a build ágyazza be: img/aik_1.* … img/aik_7.* (amíg nincs kép, helykitöltő SVG).
    Tételenként: ai (true = MI-vel készült), why (magyarázat a döntés után), tells (árulkodó jelek, elhagyható),
    source (forrás vagy eszköz – az összegzésben is látszik). */
 const DF_MIVAGY = {
   unit:"ib6", id:"ib6-mivagyvalodi", type:"aikep", prac:true, keepOrder:true,
   title:"MI vagy valódi? – képfelismerés",
-  lead:"Nyolc kép, nyolc döntés: melyiket fényképezték, és melyiket generálta mesterséges intelligencia?",
+  lead:"Hét kép, hét döntés: melyiket fényképezték, és melyiket generálta mesterséges intelligencia?",
   task:"Nézd meg alaposan a képet (kattintással nagyítható), és döntsd el, hogy MI-vel készült vagy valódi fotó. A gombokkal azt is jelzed, mennyire vagy biztos benne. A döntés után megtudod a választ, és azt is, mi árulkodott – vagy épp mi nem.",
   note:"A képek egy része MI-vel készült, a többi valódi fotó. A forrásokat a feladat végén mutatjuk meg.",
   items:[
@@ -3665,8 +3665,7 @@ const DF_MIVAGY = {
         "A jobb oldali nézőtéren ülők a medencéhez képest furcsa szögben ülnek, mintha nem is a víz felé fordulnának.",
         "Forrás nélkül terjedő, megható történet: az ilyen képek a lájkokból és a megosztásokból élnek, ezért különösen érdemes rákeresni, honnan származnak."
       ],
-      source:"" },
-    { img:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjkwMCIgdmlld0JveD0iMCAwIDEyMDAgOTAwIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOTAwIiBmaWxsPSIjZGZlMmVhIi8+CjxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjExMjAiIGhlaWdodD0iODIwIiByeD0iMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdhODY5OSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtZGFzaGFycmF5PSIyNiAxOCIvPgo8dGV4dCB4PSI2MDAiIHk9IjQyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5NiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzNiNDY1NiI+OC4ga8OpcCBoZWx5ZTwvdGV4dD4KPHRleHQgeD0iNjAwIiB5PSI1MTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDQiIGZpbGw9IiM1ODYzNzQiPmlkZSBrZXLDvGwgYSBrw6lwZWQ8L3RleHQ+Cjwvc3ZnPg==", ai:false, why:"Helykitöltő – ide kerül a 8. kép magyarázata.", tells:[], source:"helykitöltő" }
+      source:"" }
   ],
   debrief:{
     title:"Ránézésre csak tippelni lehet",
